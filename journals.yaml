@@ -1,0 +1,55 @@
+# music-journal-tracker 期刊清单
+# 顺序即输出顺序；三大顶刊（MTS / JMT / Music Analysis）恒居前三。
+# 所有 ISSN 均于 2026-10-10 经 https://api.crossref.org/journals?query=<刊名> 实测核对，
+# 详见 README.md。不要凭印象改动 ISSN：错一位会静默取到另一本刊。
+#
+# 字段：
+#   name_en   刊名（原文）
+#   publisher 出版社
+#   issn      一个 ISSN，或多个 ISSN 的列表（取其中最新一期者）
+#
+# Intégral（Eastman）与 Theory and Practice（MTSNYS）已于 2026-10-10 剔除：两刊无 DOI，
+# CrossRef 与 OpenAlex 均未收录，靠元数据源取不到。详见 README.md。
+
+journals:
+  - name_en: Music Theory Spectrum
+    publisher: Oxford University Press
+    issn: 0195-6167
+
+  - name_en: Journal of Music Theory
+    publisher: Duke University Press
+    issn: 0022-2909
+
+  - name_en: Music Analysis
+    publisher: Wiley
+    issn: 0262-5245
+
+  - name_en: Journal of the American Musicological Society
+    publisher: University of California Press
+    issn: 0003-0139
+
+  - name_en: Music Theory and Analysis
+    publisher: Leuven University Press
+    issn: 2295-5917
+
+  - name_en: Perspectives of New Music
+    publisher: Project MUSE
+    issn:
+      - 2325-7180
+      - 0031-6016
+
+  - name_en: Twentieth-Century Music
+    publisher: Cambridge University Press
+    issn: 1478-5722
+
+  - name_en: Contemporary Music Review
+    publisher: Taylor & Francis
+    issn: 0749-4467
+
+  - name_en: Tempo
+    publisher: Cambridge University Press
+    issn: 0040-2982
+
+  - name_en: Music Theory Online
+    publisher: Society for Music Theory
+    issn: 1067-3040
